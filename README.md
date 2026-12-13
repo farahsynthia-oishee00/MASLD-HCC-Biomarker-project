@@ -19,17 +19,17 @@ I used transcriptomic and longitudinal clinical survival data from **445 human l
 ### 1. Global Gene Expression Changes (Volcano Plot)
 ![Volcano Plot](Figure1_Volcano_Plot.png)
 * **What We See:** Out of >20,000 genes across 445 liver biopsies (225 HCC vs. 220 non-tumor), **`PTTG1`** is strongly upregulated which indicates active tumor proliferation. On the other hand, **`ECM1`**, **`VIPR1`**, **`CYP1A2`**, **`LCAT`**, and **`ESR1`** are significantly downregulated (FDR < 0.05, |Log2FC| > 1.5).
-* **Clinical Intepretation:** Loss of **`ECM1`** and **`VIPR1`** disrupts normal hepatocytes membrane and cell structure and causes chronic liver disease & later more prone to fibrosis like features. Simultaneously, downregulation of **`CYP1A2`** and **`LCAT`** impair hepatic enzyme induction/inhibition activity that may hamper pharmacokinetcs pathways and may reduce detoxification ability causing toxin accumulation, and limiting drug efficacy, all of which lead to worse HCC prognosis.
+* **Clinical Interpretation:** Loss of **`ECM1`** and **`VIPR1`** disrupts normal hepatocytes membrane and cell structure and causes chronic liver disease & later more prone to fibrosis like features. Simultaneously, downregulation of **`CYP1A2`** and **`LCAT`** impair hepatic enzyme induction/inhibition activity that may hamper pharmacokinetcs pathways and may reduce detoxification ability causing toxin accumulation, and limiting drug efficacy, all of which lead to worse HCC prognosis.
 *
 ### 2. Top 30 Biomarker Signature (Heatmap)
 ![Heatmap](Figure2_Heatmap.png)
 * **What We See:** Row-scaled Z-score clustering of the top 30 genes clearly separates healthy liver tissues (left, blue) from HCC tumors (right, red). Overactive cell-cycle genes (**PTTG1**, **RRM2**, **CCNB1**, **KPNA2**) cluster at the top, while suppressed metabolic and detoxification enzymes (**CYP1A2**, **CYP3A4**, **LCAT**, **NAT2**) cluster at the bottom.
-* **Clinical Intepretation:** This clear contrast confirms that rapid tumor proliferation alongside the loss of normal liver detoxification and lipid metabolism. The slight color overlap inside the tumor group reflects real world **tumor heterogeneity** across early and advanced cancer stages.
+* **Clinical Interpretation:** This clear contrast confirms that rapid tumor proliferation alongside the loss of normal liver detoxification and lipid metabolism. The slight color overlap inside the tumor group reflects real world **tumor heterogeneity** across early and advanced cancer stages.
 * 
 * ### 3. Breakdown of Lipid Metabolism, Detoxification & Synthetic Function (GO Enrichment)
 ![Pathway Enrichment](Figure3_Pathway_Enrichment.png)
 * **What We See:** Dysregulated genes are heavily enriched in **`small molecule catabolic process`**, **`response to xenobiotic stimulus`**, **`carboxylic acid biosynthetic process`**, and **`fatty acid metabolic process`** (adjusted p < 10^-20).
-* **Clinical Intepretation:** Disrupted fatty acid metabolism connects MASLD lipid overload directly to HCC progression. At the same time, impaired xenobiotic and small molecule catabolism weakens hepatic detoxification and excretion causing environmental toxins and drug metabolites to accumulate. Furthermore, disruption of **`carboxylic acid biosynthetic process`** reflects impaired hepatic synthetic function affecting clotting factor synthesis and vascular homeostasis which puts patients to higher risk of coagulopathy and **portal hypertension** complications.
+* **Clinical Interpretation:** Disrupted fatty acid metabolism connects MASLD lipid overload directly to HCC progression. At the same time, impaired xenobiotic and small molecule catabolism weakens hepatic detoxification and excretion causing environmental toxins and drug metabolites to accumulate. Furthermore, disruption of **`carboxylic acid biosynthetic process`** reflects impaired hepatic synthetic function affecting clotting factor synthesis and vascular homeostasis which puts patients to higher risk of coagulopathy and **portal hypertension** complications.
 * 
 * ### 4. Patient Survival Analysis (`PTTG1`)
 ![Survival Curve](Figure4_Survival_Curve.png)
@@ -39,7 +39,7 @@ I used transcriptomic and longitudinal clinical survival data from **445 human l
 * ### 5. Diagnostic Accuracy (ROC Curve)
 ![ROC Curve](Figure5_ROC_Curve.png)
 * **What We See:** Across all 445 liver biopsies, **`PTTG1` (AUC = 0.981)** and **`CYP1A2` (AUC = 0.970)** separated HCC tumors from non-tumor liver tissues with >97% diagnostic accuracy, maintaining >90% sensitivity at >95% specificity.
-* **Clinical Intepretation:** The sharp vertical rise of both curves shows that high specificity is preserved without misclassifying healthy hepatocytes. Using both genes together as a dual-biomarker panel could help screen early malignant transformation in high-risk MASLD patients before advanced symptoms appear or premalignancy stages.
+* **Clinical Interpretation:** The sharp vertical rise of both curves shows that high specificity is preserved without misclassifying healthy hepatocytes. Using both genes together as a dual-biomarker panel could help screen early malignant transformation in high-risk MASLD patients before advanced symptoms appear or premalignancy stages.
 *
 ### 6. Therapeutic Targets & Drug Metabolism Profile
 ![Therapeutic Targets](Figure6_Therapeutic_Targets.png)
