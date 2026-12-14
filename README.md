@@ -57,7 +57,6 @@ I used transcriptomic and longitudinal clinical survival data from **445 human l
 ---
 
 ## 5. Files in This Repository
-## 5. Files in This Repository
 * `MASLD_HCC_ANALYSIS.R` : The complete R script used for data extraction, paired differential expression (`limma`), pathway enrichment, survival analysis, and ROC modeling.
 * `Figure1_Volcano_Plot.png` to `Figure6_Therapeutic_Targets.png` : High-resolution (300 DPI) figures illustrating gene expression, pathways, survival outcomes, diagnostic accuracy, and drug-metabolizing targets.
 * `Top_50_DEGs.csv` : Summary table of the top 50 differentially expressed genes with Log2FC and FDR-adjusted p-values.
