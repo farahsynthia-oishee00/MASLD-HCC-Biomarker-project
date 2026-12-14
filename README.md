@@ -34,13 +34,13 @@ I used transcriptomic and longitudinal clinical survival data from **445 human l
 * ### 4. Patient Survival Analysis (`PTTG1`)
 ![Survival Curve](Figure4_Survival_Curve.png)
 * **What We See:** Among HCC patients with complete follow-up data (n = 221), splitting the cohort at the intra tumor median (~8.4) showed lower 60 month overall survival in the **High `PTTG1`** group (n = 112, ~50% survival) compared to the **Low `PTTG1`** group (n = 109, ~62% survival), showing an adverse prognostic trend (**log-rank p = 0.12**).
-* ![Optimal Survival Curve](Figure7_Optimal_Survival.png)
-* **Clinical & Methodological Limitation:** Because normal liver tissue has a baseline **`PTTG1`** expression around **~4.0**, cutting strictly at the intra tumor median **(~8.4)** places patients with moderately elevated levels **(~6.5–8.0)** into the "Low" group. This blurs the survival difference and keeps the p value above 0.05; applying an ROC guided optimal cutoff **(~6.5–7.0)** in a larger cohort would give a more clinically meaningful separation.Later, we found a statistically significant optimal cut-off at *8.37* (*log-rank p = 0.0057), which is very close to the median value (8.4). However, since normal liver tissue has a baseline PTTG1 expression around *~4.0*, setting the cut-off at ~8.37–8.4 is still too high and misses many moderately high-risk patients. Clinically, a lower cut-off around *~7.0–7.5** would be much better for real-world prognosis, even though it did not reach statistical significance in this smaller cohort.
-
+* **Clinical & Methodological Limitation:** Because normal liver tissue has a baseline **`PTTG1`** expression around **~4.0**, cutting strictly at the intra tumor median **(~8.4)** places patients with moderately elevated levels **(~6.5–8.0)** into the "Low" group. This blurs the survival difference and keeps the p value above 0.05; applying an ROC guided optimal cutoff **(~6.5–7.0)** in a larger cohort would give a more clinically meaningful separation.
+* 
 * ### 5. Diagnostic Accuracy (ROC Curve)
 ![ROC Curve](Figure5_ROC_Curve.png)
 * **What We See:** Across all 445 liver biopsies, **`PTTG1` (AUC = 0.981)** and **`CYP1A2` (AUC = 0.970)** separated HCC tumors from non-tumor liver tissues with >97% diagnostic accuracy, maintaining >90% sensitivity at >95% specificity.
-* **Clinical Interpretation:** The sharp vertical rise of both curves shows that high specificity is preserved without misclassifying healthy hepatocytes. Using both genes together as a dual-biomarker panel could help screen early malignant transformation in high-risk MASLD patients before advanced symptoms appear or premalignancy stages.
+* **Clinical Interpretation:** The sharp vertical rise of both curves shows that high specificity is preserved without misclassifying healthy hepatocytes. Using both genes together as a dual-biomarker panel could help screen early malignant transformation in high-risk MASLD patients before advanced symptoms appear or premalignancy stages. Since these ROC results come from a single discovery cohort (`GSE14520`), external validation in an independent dataset (such as `TCGA-LIHC`) is needed before clinical use.**
+*
 *
 ### 6. Therapeutic Targets & Drug Metabolism Profile
 ![Therapeutic Targets](Figure6_Therapeutic_Targets.png)
@@ -57,7 +57,8 @@ I used transcriptomic and longitudinal clinical survival data from **445 human l
 ---
 
 ## 5. Files in This Repository
-* `MASLD_HCC_ANALYSIS.R`: The complete R script used for data extraction, differential gene expression (`limma`), pathway enrichment, survival modeling, ROC curves, and plotting.
-* `Figure1_Volcano_Plot.png` to `Figure7_Optimal_Survival.png`: High-resolution (300 DPI) figures showing the differential expression, pathway analysis, survival outcomes, diagnostic accuracy, and therapeutic targets.
-*** `Top_50_DEGs.csv`:** A summary table listing the top 50 differentially expressed genes along with their Log2 fold changes and FDR-adjusted p-values.**
+## 5. Files in This Repository
+* `MASLD_HCC_ANALYSIS.R` : The complete R script used for data extraction, paired differential expression (`limma`), pathway enrichment, survival analysis, and ROC modeling.
+* `Figure1_Volcano_Plot.png` to `Figure6_Therapeutic_Targets.png` : High-resolution (300 DPI) figures illustrating gene expression, pathways, survival outcomes, diagnostic accuracy, and drug-metabolizing targets.
+* `Top_50_DEGs.csv` : Summary table of the top 50 differentially expressed genes with Log2FC and FDR-adjusted p-values.
 *
